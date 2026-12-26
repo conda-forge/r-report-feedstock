@@ -3,7 +3,7 @@
 
 package:
   name: r-report
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a5cbe79f347b1dba58de38197b655664d92523e5b521dc0026a3190b15624819
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
